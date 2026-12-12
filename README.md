@@ -12,7 +12,7 @@
 
 永久首页：https://cgs01.com
 
-永久中转：https://cgs08.com
+永久中转：https://cgs11.com
 
 📢 官方社交媒体 |官方社交媒体
 官方推特(X)：
